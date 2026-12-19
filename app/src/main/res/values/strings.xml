@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Hexa-Ball Escape</string>
+    <string name="admob_app_id">ca-app-pub-6160291948538914~6011564792</string>
+    <string name="play_tagline">Rotate · Navigate · Escape</string>
+    <string name="share_score_template">I scored %1$d points in Hexa-Ball Escape! Can you beat my hexagonal maze run?</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="terms_title">Terms &amp; Conditions</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Hexa-Ball Escape",
+  "description": "Rotate the neon hexagonal maze, dodge deadly obstacles, collect coins, and guide the physics ball to the escape portal across 50 handcrafted levels, Time Attack, and Endless Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
